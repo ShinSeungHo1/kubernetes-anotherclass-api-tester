@@ -7,8 +7,8 @@ datasource:
 
 volume-path:
   # for windows
-  persistent-volume-data: "D:\\kuber\\local\\pv\\"
-  pod-volume-data: "D:\\kuber\\local\\pod\\"
+  persistent-volume-data: "D:\\kuber\\volume\\local\\pv\\"
+  pod-volume-data: "D:\\kuber\\volume\\local\\pod\\"
 
   # for mac
 #  persistent-volume-data: "/users/<username>/IdeaProjects/volume/local/pv/"
